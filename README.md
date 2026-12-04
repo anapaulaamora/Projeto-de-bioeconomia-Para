@@ -1,6 +1,6 @@
 # Bioeconomia e produção agroextrativista no Pará
 
-Projeto de Ciência de Dados tema 6: Bioeconomia e produção agroextrativista
+Projeto de Ciência de Dados feita por alunos do curso de Engenharia da computação do Cesupa.
 
 
 **Estado atual:** camadas bronze, silver e gold prontas.
