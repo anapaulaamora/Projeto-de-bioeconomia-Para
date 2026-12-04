@@ -1,6 +1,7 @@
 # Bioeconomia e produção agroextrativista no Pará
 
-Projeto de Ciência de Dados (tema 6): da pergunta de pesquisa até a camada gold.
+Projeto de Ciência de Dados tema 6: Bioeconomia e produção agroextrativista
+
 
 **Estado atual:** camadas bronze, silver e gold prontas.
 
@@ -46,7 +47,6 @@ Lê a bronze tabular da coleta mais recente (confere os hashes dos JSON no manif
 
 Lê a silver, grava em `data/gold/` as tabelas das três hipóteses e mostra os resultados no terminal. As colunas estão em `notebooks/dicionario_dados.md`.
 
-O notebook `notebooks/gold.ipynb` mostra as tabelas e os gráficos das três hipóteses. Gere a gold antes de executá-lo:
 
 ```powershell
 .\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace notebooks\gold.ipynb
